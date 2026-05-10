@@ -13,16 +13,16 @@
 
 <!-- Top Navbar -->
 <nav class="navbar navbar-dark bg-dark mb-4" style="background-color: black !important; margin-bottom: 0 !important;">
-    <div class="container">
-        <a class="navbar-brand" href="{{ url('/') }}" style="margin-left: 10px;">
+    <div class="container-fluid position-relative d-flex align-items-center px-4">
+        <a class="navbar-brand" href="{{ url('/') }}" >
             <img src="{{ asset('images/logo.jpg') }}"
                  alt="Logo"
                  style="height: 60px;">
         </a>
-        <a class="navbar-brand" href="{{ url('/') }}" style="color: rgb(212, 175, 55); font-size: xx-large">Medeko PB</a>
+        <a class="navbar-brand position-absolute start-50 translate-middle-x m-0" href="{{ url('/') }}" style="color: rgb(212, 175, 55); font-size: xx-large">Medeko PB</a>
 
-        <div id="navbarNav">
-            <ul  style="display: flex; justify-content: center;">
+        <div id="navbarNav" class="ms-auto">
+            <ul  style="display: flex; justify-content: center; margin-bottom: unset">
                 <li style="margin-right: 5%; margin-top: 15%; list-style: none; display: flex; justify-content: center; align-items: center;">
                     <a href="https://www.youtube.com/@marekkingpong">
                     <svg  width="40" height="40" fill="red" viewBox="0 0 24 24">
@@ -70,9 +70,8 @@
                 <li><a class="dropdown-item" href="{{ url('/klub_info') }}" style="color: rgb(212, 175, 55)">O klube</a></li>
                 <li><a class="dropdown-item" href="{{ route('league.index', ['league' => 3]) }}" style="color: rgb(212, 175, 55)">3. liga</a></li>
                 <li><a class="dropdown-item" href="{{ route('league.index', ['league' => 7]) }}" style="color: rgb(212, 175, 55)">7. liga</a></li>
-                <li><a class="dropdown-item" href="{{ url('/') }}" style="color: rgb(212, 175, 55)">Zápasy</a></li>
-                <li><a class="dropdown-item" href="{{ url('/') }}" style="color: rgb(212, 175, 55)">Hracia miestnosť</a></li>
-                <li><a class="dropdown-item" href="{{ url('/') }}" style="color: rgb(212, 175, 55)">Tabuľka</a></li>
+                <li><a class="dropdown-item" href="{{ url('/zapasy') }}" style="color: rgb(212, 175, 55)">Zápasy</a></li>
+                <li><a class="dropdown-item" href="{{ url('/miestnost') }}" style="color: rgb(212, 175, 55)">Hracia miestnosť</a></li>
             </ul>
         </li>
         <li class="nav-item dropdown" style="margin-right: 15%; color: rgb(212, 175, 55)">
@@ -114,7 +113,7 @@
             <a class="nav-link" href="{{ url('/') }}">Média</a>
         </li>
         <li class="nav-item" style="margin-right: 15%; color: rgb(212, 175, 55)">
-            <a class="nav-link" href="{{ url('/') }}">Kontakt</a>
+            <a class="nav-link" href="{{ url('/kontakt') }}">Kontakt</a>
         </li>
     </ul>
 </nav>
