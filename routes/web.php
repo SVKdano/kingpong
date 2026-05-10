@@ -19,4 +19,6 @@ Route::get('/league/{league}', [LeagueController::class, 'index'])->name('league
 Route::fallback(function () {
     return response()->view('errors.error', [], 404);
 });
+Route::get('/miestnost', function () { return view('components.place.place'); });
+Route::get('/kontakt', function () { return view('components.contact.contact'); });
 

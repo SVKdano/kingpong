@@ -9,15 +9,16 @@
                     margin-top: 2%;
                     margin-left: auto;
                     margin-right: auto">
-        <h6 style="color: #1a1a1a; font-weight: bold;">Najbližší zápas 3. liga: 7.2.2026 Trenčín, Pruské (Doma)</h6>
-        <h6 style="color: #1a1a1a; font-weight: bold;">Najbližší zápas 7. liga: 6.2.2026 Dohňany (Doma)</h6>
+        <h6 style="color: #c00808; font-weight: bold;">MEDEKO OPEN už 23.5.2026</h6>
+        <h6 style="color: #1a1a1a; font-weight: bold;">Najbližší zápas 3. liga: SKONČENÉ (4.miesto z 14 tímov)</h6>
+        <h6 style="color: #1a1a1a; font-weight: bold;">Najbližší zápas 7. liga: SKONČENÉ (5.miesto z 13 tímov)</h6>
     </div>
 
     <div class="d-flex flex-column align-items-center justify-content-center" style="min-height: 70vh;">
 
-        <h2 class="mb-4" style="color: rgb(212, 175, 55);">Vitajte, na stránke sa pracuje! </h2>
-
-        <img src="https://media1.tenor.com/m/7tRddlNUNNcAAAAC/hammer-on-head-minions.gif"
+        <h2 class="mb-4" style="color: rgb(212, 175, 55);">MEDEKO OPEN už 23.5.! </h2>
+        <h2 class="mb-4" style="color: rgb(212, 175, 55);"><a href="https://turnaje.sstz.sk/turnaj/medeko-open-2026">REGISTRÁCIA</a> </h2>
+        <img src="https://media1.tenor.com/m/zqlxhuu2qCsAAAAC/table-tennis-stuart-the-minion.gif"
              alt="Hammer on Head Minion"
              style="max-width: 100%; height: auto; border-radius: 20px; box-shadow: 0 5px 15px rgba(0,0,0,0.3);">
     </div>
